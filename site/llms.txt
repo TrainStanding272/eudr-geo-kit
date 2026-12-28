@@ -1,0 +1,9 @@
+# EUDR GeoKit
+
+> Free client-side GeoJSON plot-coordinate validator and Article 13 Due Diligence checker for the EU Deforestation Regulation (Reg. (EU) 2023/1115, 2025/1093 & 2025/2650).
+
+- Tool: https://trainstanding272.github.io/eudr-geo-kit/
+- Offline 6-sheet Excel Kit (£29.00): https://gumroad.com/l/eu-eudr-2026-geolocation-due-diligence-kit
+- Support: https://github.com/TrainStanding272/eudr-geo-kit/issues
+
+Zero server uploads, zero PII, non-legal planning tool.
