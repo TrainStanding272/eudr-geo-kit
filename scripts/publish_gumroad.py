@@ -90,13 +90,16 @@ class GumroadClient:
     def upload_direct_image(self, path: Path) -> str:
         raw = path.read_bytes()
         md5_b64 = base64.b64encode(hashlib.md5(raw).digest()).decode("ascii")
-        du = self.request("POST", "/media/direct_uploads", [
+        du = self.request("POST", "/direct_uploads", [
             ("blob[filename]", path.name),
             ("blob[byte_size]", str(len(raw))),
             ("blob[checksum]", md5_b64),
             ("blob[content_type]", "image/png"),
         ])
-        hdrs = dict(du["direct_upload"]["headers"])
+        hdrs = dict(du["direct_upload"].get("headers") or {})
+        hdrs.setdefault("Content-Type", "image/png")
+        hdrs.setdefault("Content-MD5", md5_b64)
+        hdrs["Content-Length"] = str(len(raw))
         put_req = urllib.request.Request(du["direct_upload"]["url"], data=raw, headers=hdrs, method="PUT")
         with urllib.request.urlopen(put_req, timeout=60) as _:
             pass
