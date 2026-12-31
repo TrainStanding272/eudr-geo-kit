@@ -7,7 +7,7 @@ Repo-level rules for AI coding agents working in `TrainStanding272/eudr-geo-kit`
 - Support URL: `https://github.com/TrainStanding272/eudr-geo-kit/issues`.
 
 ## 2. Zero-PII & Security Guardrails
-- 100% client-side static tool (`site/`); no uploads, cookies, tracking, personal emails, Drive/Docs/Sheets links, or tokens committed to git.
+- 100% client-side static tool (`site/`); no uploads, cookies, or personal tracking (privacy-first cookieless counts only), personal emails, Drive/Docs/Sheets links, or tokens committed to git.
 - Keep non-legal planning disclaimer visible on the site, PDF, workbook, and Gumroad listing.
 
 ## 3. Workbook & Formula Quality
