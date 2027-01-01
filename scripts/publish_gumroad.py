@@ -18,9 +18,9 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 API_BASE = "https://api.gumroad.com/v2"
 
 DESCRIPTION_HTML = (
-    "<p>Offline 6-sheet Excel compliance kit and Quick-Start PDF guide for the EU Deforestation "
-    "Regulation (Reg. (EU) 2023/1115), country benchmarking (Reg. (EU) 2025/1093), and updated "
-    "application deadlines (Reg. (EU) 2025/2650: 30 Dec 2026 large/medium + timber; 30 Jun 2027 micro/small).</p>"
+    "<p><strong>Catch swapped lat/lon, unclosed rings, and 6-decimal TRACES NT truncation errors in your "
+    "browser before uploading supplier plots.</strong> Zero uploads, zero PII; upgrade to the &pound;29.00 "
+    "offline 6-sheet Excel DDS Traceability Pack for Reg. (EU) 2023/1115, 2025/1093, and 2025/2650.</p>"
     "<h3>What Is Included</h3>"
     "<ul>"
     "<li><strong>Dashboard:</strong> Live KPI summary, readiness counters, and statutory deadlines.</li>"

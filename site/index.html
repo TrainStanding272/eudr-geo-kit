@@ -3,30 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>EUDR GeoKit — Free GeoJSON Plot Validator &amp; Article 13 Due Diligence Checker</title>
-  <meta name="description" content="100% browser-only EU Deforestation Regulation (Reg. 2023/1115, 2025/1093 &amp; 2025/2650) GeoJSON plot validator and Article 13 simplified-vs-full Due Diligence checker. Zero uploads.">
+  <title>EUDR GeoJSON Validator &amp; EC TRACES NT Polygon Checker (2026/2027 6-Decimal &amp; WGS84 Spec) | EUDR GeoKit</title>
+  <meta name="description" content="Catch swapped lat/lon, unclosed rings, and 6-decimal TRACES NT truncation errors in your browser before uploading supplier plots. 100% client-side EUDR GeoJSON validator and Article 13 checker (Reg. 2023/1115, 2025/1093, 2025/2650 &amp; 2026/2102). Zero uploads, zero PII.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://trainstanding272.github.io/eudr-geo-kit/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EUDR GeoKit">
-  <meta property="og:title" content="EUDR GeoKit — Free GeoJSON Plot Validator &amp; Article 13 Due Diligence Checker">
-  <meta property="og:description" content="100% browser-only EU Deforestation Regulation GeoJSON plot validator and Article 13 Due Diligence checker. Zero server uploads, zero PII.">
+  <meta property="og:title" content="EUDR GeoJSON Validator &amp; EC TRACES NT Polygon Checker (2026/2027 6-Decimal &amp; WGS84 Spec)">
+  <meta property="og:description" content="Catch swapped lat/lon, unclosed rings, and 6-decimal TRACES NT truncation errors in your browser before uploading supplier plots. Zero uploads, zero PII.">
   <meta property="og:url" content="https://trainstanding272.github.io/eudr-geo-kit/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="EUDR GeoKit — Free GeoJSON Plot Validator &amp; Due Diligence Checker">
-  <meta name="twitter:description" content="Validate WGS84 6-decimal EUDR GeoJSON coordinates, >4 ha polygons, RFC 7946 winding, and Article 13 obligations locally in your browser.">
+  <meta name="twitter:title" content="EUDR GeoJSON Validator &amp; EC TRACES NT Polygon Checker (2026/2027 Spec)">
+  <meta name="twitter:description" content="Validate WGS84 6-decimal EUDR GeoJSON coordinates, >4 ha polygons, ring closure, and Article 13 obligations locally in your browser.">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "EUDR GeoKit GeoJSON Plot Validator & Due Diligence Checker",
+    "name": "EUDR GeoJSON Validator & EC TRACES NT Polygon Checker (2026/2027 6-Decimal & WGS84 Spec)",
     "url": "https://trainstanding272.github.io/eudr-geo-kit/",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Any (Web Browser)",
     "isAccessibleForFree": true,
     "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"},
-    "description": "Free 100% client-side EU Deforestation Regulation (Reg. (EU) 2023/1115, 2025/1093 & 2025/2650) GeoJSON validator and Article 13 Due Diligence checker."
+    "description": "Free 100% client-side EU Deforestation Regulation (Reg. (EU) 2023/1115, 2025/1093 & 2025/2650) GeoJSON validator and EC TRACES NT polygon checker."
   }
   </script>
   <script type="application/ld+json">
@@ -34,6 +34,14 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why does EC TRACES NT reject valid-looking farm GeoJSON polygons?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "EC TRACES NT rejects polygons with swapped WGS84 [lon, lat] coordinates, unclosed boundary rings, forbidden interior holes, self-intersections, or 6-decimal coordinate truncation that collapses vertices (including Reg. 2026/2102 CN updates). Run plots locally here first or manage full DDS records in the £29.00 offline Excel DDS Traceability Pack."
+        }
+      },
       {
         "@type": "Question",
         "name": "Which GeoJSON checks does EUDR GeoKit perform?",
@@ -75,15 +83,15 @@
     <div class="container header-inner">
       <a class="brand" href="./">EUDR <span>GeoKit</span></a>
       <div>
-        <a class="btn btn-primary" href="https://gumroad.com/l/eu-eudr-2026-geolocation-due-diligence-kit?utm_source=github_pages&amp;utm_medium=web_tool&amp;utm_campaign=eudr_geo_kit_mvp" target="_blank" rel="noopener noreferrer">Get Excel Kit (£29.00)</a>
+        <a class="btn btn-primary" href="https://gumroad.com/l/eu-eudr-2026-geolocation-due-diligence-kit?utm_source=github_pages&amp;utm_medium=web_tool&amp;utm_campaign=eudr_geo_kit_mvp" target="_blank" rel="noopener noreferrer">Get Excel DDS Pack (£29.00)</a>
       </div>
     </div>
   </header>
 
   <main class="container">
     <section class="hero">
-      <h1>EU EUDR 2026 GeoJSON Validator &amp; Due Diligence Checker</h1>
-      <p>Validate plot coordinates (WGS84 6-decimal precision, &gt;4 ha polygon rule, ring closure &amp; RFC 7946 winding) and check Article 13 simplified vs full Due Diligence obligations under Reg. (EU) 2023/1115, Reg. (EU) 2025/1093, and Reg. (EU) 2025/2650. Runs 100% in your browser — zero server uploads, zero PII.</p>
+      <h1>EUDR GeoJSON Validator &amp; EC TRACES NT Polygon Checker</h1>
+      <p>Catch swapped lat/lon, unclosed rings, and 6-decimal TRACES NT truncation errors in your browser before uploading supplier plots (WGS84 6-decimal precision, &gt;4 ha polygon rule, RFC 7946 winding, and Article 13 checks under Reg. 2023/1115, 2025/1093 &amp; 2025/2650). Runs 100% locally in your browser: zero server uploads, zero PII.</p>
     </section>
 
     <section class="card" id="validator">
@@ -150,9 +158,17 @@
     </section>
 
     <section class="card">
-      <h2>Need the Full Offline EUDR Compliance Workbook?</h2>
-      <p style="color:var(--muted);">Upgrade to the macro-free 6-sheet Excel kit (£29.00 one-off): supplier traceability register, plot coordinate log, TRACES NT DDS reference tracker, 5-year archive retention calculator, country-risk lookup table, and 1-page Quick-Start PDF guide.</p>
-      <a class="btn btn-primary" href="https://gumroad.com/l/eu-eudr-2026-geolocation-due-diligence-kit?utm_source=github_pages&amp;utm_medium=web_tool&amp;utm_campaign=eudr_geo_kit_mvp" target="_blank" rel="noopener noreferrer">Get the EU EUDR 2026 Excel Kit (£29.00)</a>
+      <h2>Upgrade to the Offline Excel DDS Traceability Pack (£29.00)</h2>
+      <p style="color:var(--muted);">Catch swapped lat/lon, unclosed rings, and 6-decimal TRACES NT truncation errors in your browser, then manage supplier traceability in the macro-free 6-sheet Excel DDS Traceability Pack (£29.00 one-off): plot coordinate log, TRACES NT DDS reference tracker, 5-year archive retention calculator, country-risk lookup table, and 1-page Quick-Start PDF guide.</p>
+      <a class="btn btn-primary" href="https://gumroad.com/l/eu-eudr-2026-geolocation-due-diligence-kit?utm_source=github_pages&amp;utm_medium=web_tool&amp;utm_campaign=eudr_geo_kit_mvp" target="_blank" rel="noopener noreferrer">Get Offline Excel DDS Traceability Pack (£29.00)</a>
+    </section>
+
+    <section class="card" id="faq">
+      <h2>Frequently Asked Questions</h2>
+      <h3>Why does EC TRACES NT reject valid-looking farm GeoJSON polygons?</h3>
+      <p style="color:var(--muted);">EC TRACES NT expects strict WGS84 <code>[lon, lat]</code> ordering, closed outer rings, no forbidden interior holes, no self-intersections, and clean 6-decimal coordinates where truncation does not collapse tiny vertices (alongside current Reg. 2026/2102 CN updates). Check your GeoJSON above before uploading, and track approved plots in the <a href="https://gumroad.com/l/eu-eudr-2026-geolocation-due-diligence-kit?utm_source=github_pages&amp;utm_medium=faq&amp;utm_campaign=eudr_geo_kit_mvp" target="_blank" rel="noopener noreferrer">£29.00 offline Excel DDS Traceability Pack</a>.</p>
+      <h3>Are my GeoJSON plot files uploaded to any external server?</h3>
+      <p style="color:var(--muted);">No. Everything runs 100% locally in your browser with zero uploads, zero cookies, and zero PII.</p>
     </section>
   </main>
 

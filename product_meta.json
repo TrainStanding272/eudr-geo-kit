@@ -12,7 +12,7 @@
     "supply chain",
     "excel kit"
   ],
-  "custom_summary": "Offline multi-sheet Excel kit for EU Deforestation Regulation (Reg. 2023/1115, 2025/1093 & 2025/2650). Tracks supplier traceability, plot coordinates, country risk, DDS references, and 5-year archive dates.",
+  "custom_summary": "Catch swapped lat/lon, unclosed rings, and 6-decimal TRACES NT truncation errors in your browser before uploading supplier plots. Zero uploads, zero PII; upgrade to the £29.00 offline Excel DDS Traceability Pack.",
   "custom_receipt_text": "Thank you for buying EUDR GeoKit. Unzip the kit for the macro-free Excel workbook and Quick-Start PDF guide. For bug reports or support, open an issue at https://github.com/TrainStanding272/eudr-geo-kit/issues.",
   "support_url": "https://github.com/TrainStanding272/eudr-geo-kit/issues",
   "site_url": "https://trainstanding272.github.io/eudr-geo-kit/"
