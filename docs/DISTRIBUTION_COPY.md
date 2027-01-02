@@ -2,7 +2,6 @@
 
 - **Target:** PR to `https://github.com/awesomelistsio/awesome-sustainability`
 - **Site URL:** `https://trainstanding272.github.io/eudr-geo-kit/`
-- **Gumroad SKU:** `https://ukfinancetemplates1.gumroad.com/l/eu-eudr-2026-geolocation-due-diligence-kit`
 - **Support:** `https://github.com/TrainStanding272/eudr-geo-kit/issues`
 
 ## Locked Blurb
